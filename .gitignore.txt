@@ -1,0 +1,11 @@
+*.o
+*.d
+*.axf
+*.elf
+*.hex
+*.map
+*.dep
+Debug/
+Release/
+Listings/
+Objects/
